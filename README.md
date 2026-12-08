@@ -1,3 +1,5 @@
+> **Archived (December 2026).** This plugin is no longer maintained here; development continues in a private monorepo. The code stays available as it is.
+
 # pretix-voucher-statistics
 
 A pretix plugin that adds detailed statistics and analytics for vouchers.
